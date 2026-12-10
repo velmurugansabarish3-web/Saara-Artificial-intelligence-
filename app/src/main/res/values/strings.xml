@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SAARA AI</string>
+    <string name="app_tagline">YOUR INTELLIGENT AI ASSISTANT</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_pdf_too_large">PDF exceeds the 20 MB inline limit for Gemini analysis.</string>
+    <string name="error_mic_permission">Microphone permission is required for Voice Assistant.</string>
+</resources>

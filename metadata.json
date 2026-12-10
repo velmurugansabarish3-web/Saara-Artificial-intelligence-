@@ -1,0 +1,6 @@
+{
+  "name": "SAARA AI",
+  "description": "SAARA AI — Your Intelligent AI Assistant for Gemini AI chat, image studio, voice assistant, study & coding help, PDF analysis, and cloud-synced chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
